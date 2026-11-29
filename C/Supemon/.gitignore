@@ -1,0 +1,17 @@
+# Fichiers compilés
+obj/
+bin/
+*.o
+*.exe
+*.out
+
+# Fichier de sauvegarde du jeu
+supemon_save.dat
+
+# IDE
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db

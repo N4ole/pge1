@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CinéVillage - Recherche</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">🎬 CinéVillage</div>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="search.html" class="active">Recherche</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="search-section">
+      <h1>Rechercher un film</h1>
+      <div class="search-container">
+        <input type="text" id="search-input" placeholder="Titre du film (ex: Batman)..." autocomplete="off">
+      </div>
+      
+      <div id="results-info"></div>
+      
+      <div id="search-results" class="movie-grid">
+        <!-- Résultats ici -->
+      </div>
+
+      <div class="actions">
+        <button id="load-more-results" class="btn-primary" style="display: none;">Voir plus de résultats</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 CinéVillage</p>
+  </footer>
+
+
+  <script src="../js/main.js"></script>
+  <script src="../js/search.js"></script>
+</body>
+</html>

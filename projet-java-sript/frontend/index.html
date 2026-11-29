@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CinéVillage - Accueil</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">🎬 CinéVillage</div>
+      <ul>
+        <li><a href="index.html" class="active">Accueil</a></li>
+        <li><a href="search.html">Recherche</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="trending">
+      <h1>Films à la une</h1>
+      <div id="trending-grid" class="movie-grid">
+        <!-- films tendances ici -->
+      </div>
+    </section>
+
+    <section id="recent">
+      <h2>Sorties 2024</h2>
+      <div id="recent-grid" class="movie-grid">
+        <!-- films 2024 ici -->
+      </div>
+      <div class="actions">
+        <button id="load-more-btn" class="btn-primary">Charger plus de films 2024</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 CinéVillage - Données fournies par OMDb API</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/index.js"></script>
+</body>
+</html>

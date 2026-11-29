@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="Supemon" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/supemon" prefix_auto="0" extension_auto="1" />
+				<Option object_output="obj/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+					<Add option="-DDEBUG" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/supemon" prefix_auto="0" extension_auto="1" />
+				<Option object_output="obj/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-Wextra" />
+			<Add option="-std=c99" />
+			<Add directory="include" />
+		</Compiler>
+		<Linker>
+			<Add option="-lm" />
+		</Linker>
+		<Unit filename="include\center.h" />
+		<Unit filename="include\combat.h" />
+		<Unit filename="include\game.h" />
+		<Unit filename="include\items.h" />
+		<Unit filename="include\player.h" />
+		<Unit filename="include\save.h" />
+		<Unit filename="include\shop.h" />
+		<Unit filename="include\supemon.h" />
+		<Unit filename="include\types.h" />
+		<Unit filename="include\utils.h" />
+		<Unit filename="src\center.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src\combat.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src\game.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src\items.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src\main.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src\player.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src\save.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src\shop.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src\supemon.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src\utils.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>

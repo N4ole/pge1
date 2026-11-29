@@ -1,0 +1,7 @@
+# Archives d'origine (conservées en local)
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,269 @@
+:root {
+  --primary-color: #e50914;
+  --background-color: #141414;
+  --card-bg: #1f1f1f;
+  --text-color: #ffffff;
+  --text-secondary: #b3b3b3;
+  --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--background-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Header */
+header {
+  background-color: rgba(0, 0, 0, 0.9);
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a {
+  color: var(--text-secondary);
+  transition: color 0.3s;
+}
+
+nav a:hover, nav a.active {
+  color: var(--text-color);
+}
+
+/* Main Layout */
+main {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 80vh;
+}
+
+h1, h2 {
+  margin-bottom: 1.5rem;
+}
+
+/* Grid System */
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* Movie Card */
+.movie-card {
+  background-color: var(--card-bg);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.movie-card:hover {
+  transform: scale(1.03);
+}
+
+.card-image img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 1rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-content h3 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.card-content .year {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.btn-details {
+  margin-top: auto;
+  display: inline-block;
+  background-color: #333;
+  color: white;
+  padding: 0.5rem;
+  text-align: center;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.btn-details:hover {
+  background-color: var(--primary-color);
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn-primary:hover {
+  background-color: #b20710;
+}
+
+.btn-secondary {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--text-secondary);
+  border: 1px solid var(--text-secondary);
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+}
+
+.actions {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+/* Search Page */
+.search-container {
+  margin-bottom: 2rem;
+}
+
+#search-input {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.2rem;
+  border-radius: 4px;
+  border: none;
+  background-color: #333;
+  color: white;
+}
+
+#results-info {
+  margin-bottom: 1rem;
+  color: var(--text-secondary);
+}
+
+/* Movie Detail Page */
+.movie-detail {
+  display: flex;
+  gap: 2rem;
+  background-color: var(--card-bg);
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.detail-poster img {
+  max-width: 300px;
+  border-radius: 4px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+.detail-content {
+  flex: 1;
+}
+
+.meta-tags {
+  display: flex;
+  gap: 10px;
+  margin: 1rem 0;
+  flex-wrap: wrap;
+}
+
+.tag {
+  background-color: #333;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+.plot {
+  margin: 1.5rem 0;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.credits p {
+  margin-bottom: 0.5rem;
+  color: var(--text-secondary);
+}
+
+.credits strong {
+  color: var(--text-color);
+}
+
+.ratings {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #333;
+}
+
+.ratings ul {
+  list-style: none;
+  margin-top: 0.5rem;
+}
+
+/* Loader & Error */
+.loader {
+  text-align: center;
+  padding: 2rem;
+  font-size: 1.2rem;
+  color: var(--primary-color);
+}
+
+.error {
+  text-align: center;
+  padding: 2rem;
+  color: #ff4444;
+  background-color: rgba(255, 68, 68, 0.1);
+  border-radius: 4px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .movie-detail {
+    flex-direction: column;
+  }
+  
+  .detail-poster img {
+    width: 100%;
+    max-width: none;
+  }
+}
